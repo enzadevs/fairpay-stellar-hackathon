@@ -7,7 +7,7 @@ FairPay is a subscription for apps. When a person opens the app, the app gets pa
 | | |
 |---|---|
 | **Try it live** | https://fairpay-stellar-hackathon.vercel.app/try |
-| **Watch the video** | https://www.google.com |
+| **Watch the video** | https://youtu.be/sjiUcVY72Qs |
 
 It runs on the Stellar **test network**, so no real money is used. It was built during the hackathon: [the contract](https://stellar.expert/explorer/testnet/contract/CAJCVHEB2G4JJ2TVVC63AZYZGDPW34N5VEJC3HB26B5G4EYVQ3SLWOTE) was created on December 24, 2026.
 
