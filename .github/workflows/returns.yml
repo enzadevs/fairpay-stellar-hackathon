@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - run: curl --fail --silent --show-error --retry 2 --max-time 30 -X POST https://fairpay-tau.vercel.app/api/returns
+      - run: curl --fail --silent --show-error --retry 2 --max-time 30 -X POST https://fairpay-stellar-hackathon.vercel.app/api/returns
