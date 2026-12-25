@@ -1,0 +1,13 @@
+name: Send unopened months back
+# The site also does this when someone signed in opens it. GitHub may start this a few minutes late.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  returns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: curl --fail --silent --show-error --retry 2 --max-time 30 -X POST https://fairpay-tau.vercel.app/api/returns

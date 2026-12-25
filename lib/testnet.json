@@ -1,0 +1,20 @@
+{
+  "fairpay": "CAJCVHEB2G4JJ2TVVC63AZYZGDPW34N5VEJC3HB26B5G4EYVQ3SLWOTE",
+  "faucet": "CBWFNQDNMISKPGBVR6DV22VH4UTRMK3UZBRMFZUAPSLWERJPMD3RX7ED",
+  "token": "CBSEMAYXKLHOI4U7C43VQMID4MSGBXAMRO4U7XZURK5YKSN7TRPGHZT3",
+  "demo": 1,
+  "issuer": "GDYWPOE6VNRBNQETAZNQ5KUKVCJGBXE5OCTFCTGWIQ2YSU2EYPJ3PPXK",
+  "txs": {
+    "token": "84c7649960929834bdab40a6f171d717c5b9c185cf11d0485322fc9f96f4a6f9",
+    "faucet code": "a2d55da7bca42c5471d625be5c69d70586dc1b5e1f28bbbad9b642b2b5259d30",
+    "faucet": "0b1d3a7ab08ead1e3dcddc9a9575879df77b8a4117cf8c65be82e27c00a5bda7",
+    "fairpay code": "67b5572c63acd5bba9d93cced122c5982b2c7faf425173144d8dcd307609bdc9",
+    "fairpay": "260c38f086dbc19d4c26ec212a956f717dd551b02a164e903ed5442685bbe165",
+    "faucet is token admin": "2de4c308080a8e96f9a4437c995e85bc0ef77f6b6ae9fdaf5d204a2ee08af6a7",
+    "demo app can hold dollars": "0550fe368fe729b72b811f7766f3685e8dda7bd7d3460ed71db0ac9279be6c4a",
+    "demo app": "aa719099c440ccfd68e3aee7944aef89e8fea1b93c919ebc1f46831c431e3165",
+    "issuer locked": "89e24ed488fb0dbb71a2ce54a92b2547f3bc7f804b89fec608d4e0e4ef8d97bb",
+    "registry code": "d4056d4a0b02085ed7fa49d16d7b273832dcde34fbdd50df89aff129eb6099da",
+    "registry name": "6bbcf4c69e9d9b46d422b83cd1cd8b077e92234efc46c9b8b5bed7d1f5fa9172"
+  }
+}
