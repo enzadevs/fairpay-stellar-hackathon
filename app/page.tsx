@@ -19,9 +19,6 @@ export default function Home() {
         <Link className="link hide" href="#how">
           How it works
         </Link>
-        <Link className="link" href="/try">
-          Try it
-        </Link>
         <Link className="btn second compact" href="/signin">
           Sign in
         </Link>

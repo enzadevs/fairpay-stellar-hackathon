@@ -363,7 +363,7 @@ const brand=`<span class="brand"><img src="${ICON}" alt="" width="36" height="36
 const foot='<footer class="foot"><div class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 24px"><span style="padding:8px 0">Stellar test network. No real money.</span><button class="lnk" data-go="newapp" style="text-decoration:underline">Add your app</button><button class="lnk" data-snow style="text-decoration:underline"></button></div></footer>';
 /** The top bar. Only the front page has links in it. */
 const bar=(x='')=>`<div class="w"><nav class="nav">${brand}${x}</nav></div>`;
-const pub=bar(go('home','How it works','lnk hide')+go('try','Try it','lnk')+go('signin','Sign in','btn o s'));
+const pub=bar(go('home','How it works','lnk hide')+go('signin','Sign in','btn o s'));
 const app=(tab,bal='$40',has=tab==='apps'?['apps']:['subs'])=>`<aside class="side">${brand}${[['subs','My subscriptions',''],['apps','My apps',''],['money','My money',bal]].filter(([k])=>k==='money'||has.includes(k)).map(([k,t,b])=>`<button data-go="${k}" ${tab===k?'aria-current="page"':''}>${t}${b?`<b>${b}</b>`:''}</button>`).join('')}</aside>`;
 const page=(nav,body,w='mid')=>{const main=`<div class="main"><div class="w ${w}">${body}</div></div>`+foot;return nav.startsWith('<aside')?`<div class="shell">${nav}<div class="col">${main}</div></div>`:nav+main};
 const paper=(l,r,b)=>`<section class="paper"><div class="hd"><span>${l}</span><span>${r}</span></div>${b}</section>`;

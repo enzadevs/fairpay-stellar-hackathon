@@ -13,13 +13,13 @@ It runs on the Stellar **test network**, so no real money is used. It was built 
 
 ## How to run
 
-You need [Node.js](https://nodejs.org) 22.18 or newer. There is nothing to set up: no keys, no database, no `.env` file.
+You need [Node.js](https://nodejs.org) 22.18 or newer and [pnpm](https://pnpm.io/installation). There is nothing to set up: no keys, no database, no `.env` file.
 
 ```
 git clone https://github.com/enzadevs/fairpay-stellar-hackathon.git
 cd fairpay-stellar-hackathon
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Then open **http://localhost:3000/try** on a computer that has a fingerprint reader, face unlock or a device PIN.
@@ -118,9 +118,9 @@ There is no database. Every page and chart is read from the contract.
 
 | Command | What it checks |
 |---|---|
-| `npm test` | The site |
+| `pnpm test` | The site |
 | `cargo test` (in `contracts/`) | The contracts. Needs [Rust](https://rustup.rs) |
-| `npm run verify` | That the code on Stellar and in the registry is the code in this repository. Needs Rust and [Stellar CLI](https://developers.stellar.org/docs/tools/cli) **30.1.0**, because other versions write other bytes |
+| `pnpm run verify` | That the code on Stellar and in the registry is the code in this repository. Needs Rust and [Stellar CLI](https://developers.stellar.org/docs/tools/cli) **30.1.0**, because other versions write other bytes |
 
 GitHub runs the first two after every push ([check.yml](.github/workflows/check.yml)).
 
@@ -132,11 +132,11 @@ GitHub runs the first two after every push ([check.yml](.github/workflows/check.
 
 - **Test network only.** The dollars are our own test token, and the faucet gives up to $100 to anyone.
 - **Not audited.** Smart Account Kit describes itself as unaudited too.
-- **Returns can be late.** `npm start` on a server that stays on returns ended months every 30 seconds. On Vercel, short test months are watched for 4 minutes after someone locks money. Other months wait for a signed-in visitor, the [scheduled job](.github/workflows/returns.yml) or the daily job, so a return can take up to a day. The subscriber can always press a button to get it.
+- **Returns can be late.** `pnpm start` on a server that stays on returns ended months every 30 seconds. On Vercel, short test months are watched for 4 minutes after someone locks money. Other months wait for a signed-in visitor, the [scheduled job](.github/workflows/returns.yml) or the daily job, so a return can take up to a day. The subscriber can always press a button to get it.
 - **Without `proof: true`**, the answer stays in the subscriber's browser, and they can change it.
 - **One key per account.** If a device loses its fingerprint key and the key isn't synced, nobody can open the account.
 - **Made for hundreds of subscriptions.** The automatic return reads all of them each time, which is too slow for many thousands.
-- `npm run verify` was tested on Windows only.
+- `pnpm run verify` was tested on Windows only.
 
 **Mocked:** nothing on the chain. The moving coin at the top of the front page and the calculator are examples.
 
